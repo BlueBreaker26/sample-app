@@ -1,0 +1,5 @@
+credenciales.db
+__pycache__/
+*.pyc
+tempdir/
+claves.log
